@@ -36,7 +36,7 @@ Nano Banana Pro 2 is Nano Banana Pro 2 with stronger consistency across edits.
 
 - **63** prompts in this collection
 - **9** Category
-- Last updated: 2026-12-18
+- Last updated: 2026-12-19
 - apimart.ai/model/nano-banana-pro-2
 
 ## Browse by Category
